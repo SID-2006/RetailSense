@@ -1,0 +1,2 @@
+total_rows,unique_transaction_combinations,duplicate_occurrences,duplicate_percentage,invoices_containing_duplicates
+1041670,1015546,26124,2.51,4967

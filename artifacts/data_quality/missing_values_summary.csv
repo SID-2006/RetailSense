@@ -1,0 +1,10 @@
+column,missing_count,missing_percentage,non_missing_count
+customer_id,236121,22.67,805549
+invoice,0,0.0,1041670
+stockcode,0,0.0,1041670
+quantity,0,0.0,1041670
+description,0,0.0,1041670
+invoicedate,0,0.0,1041670
+price,0,0.0,1041670
+country,0,0.0,1041670
+revenue,0,0.0,1041670
