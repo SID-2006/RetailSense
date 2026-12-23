@@ -269,3 +269,61 @@ The improved Gradient Boosting model achieved the strongest overall forecasting 
 The results provide a foundation for future improvements involving better temporal validation, product-specific models, additional external features, and more reliable spike detection.
 
 **Day 6 status:** Demand forecasting and spike analysis experiments completed.
+
+## 14. Actual vs. Predicted Demand Visualization
+
+Actual and predicted demand were visualized for all five selected forecasting products using the improved Gradient Boosting model.
+
+The comparison plots show actual sales quantities against model predictions over the chronological test period.
+
+### Generated visualizations
+
+- `artifacts/eda/actual_vs_predicted_21212.png`
+- `artifacts/eda/actual_vs_predicted_22197.png`
+- `artifacts/eda/actual_vs_predicted_84077.png`
+- `artifacts/eda/actual_vs_predicted_85099B.png`
+- `artifacts/eda/actual_vs_predicted_85123A.png`
+
+These visualizations help identify:
+- Differences between actual and predicted demand.
+- Overprediction and underprediction patterns.
+- Model performance during demand fluctuations.
+- Unusual demand spikes that the model struggles to capture.
+
+The plots complement numerical evaluation metrics such as MAE, RMSE, and R² by providing a visual understanding of forecasting performance.
+
+**Visualization status:** Completed and verified.
+
+## 15. Spike Classifier Visualizations
+
+Four visualizations were generated to evaluate the trained Random Forest spike classification model using its 590 chronological test observations.
+
+### Generated visualizations
+
+1. `artifacts/eda/spike_classifier_confusion_matrix.png`
+   - Displays true positives, true negatives, false positives, and false negatives.
+
+2. `artifacts/eda/spike_classifier_precision_recall.png`
+   - Illustrates the precision-recall trade-off.
+   - Average precision (PR-AUC): 0.076.
+
+3. `artifacts/eda/spike_classifier_detection_timeline.png`
+   - Displays classification outcomes over time for the five selected products.
+   - Distinguishes true positives, false positives, false negatives, and true negatives.
+
+4. `artifacts/eda/spike_classifier_actual_vs_predicted_counts.png`
+   - Compares actual and predicted counts for normal-demand and spike observations.
+
+### Key observations
+
+- Actual demand spikes: 21.
+- Predicted demand spikes: 186.
+- Correctly identified spikes: 11.
+- Missed spikes: 10.
+- False positive predictions: 175.
+
+The visualizations demonstrate that the classifier identifies some unusual demand events but generates a substantial number of false alarms.
+
+These results reinforce the need for further improvements before using the classifier for automated retail alerts.
+
+**Visualization status:** Completed and verified.
