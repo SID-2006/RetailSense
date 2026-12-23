@@ -1,0 +1,6 @@
+Model,MAE,RMSE,R2
+Improved Gradient Boosting,170.11,310.8,-0.2636
+Previous Gradient Boosting,185.15,322.58,-0.4694
+Random Forest,189.35,337.43,-0.9474
+Lag-7 Baseline,189.97,393.76,-0.8886
+Lag-1 Baseline,194.7,410.25,-0.9569
