@@ -1,0 +1,4 @@
+method,detection_level,dataset,observations,anomalies,detection_rate_percent
+Z-score,Transaction,sales_transactions.csv,1041670,3468,0.3329269346338092
+Isolation Forest,Transaction,sales_transactions.csv,1041670,10443,1.002524791920666
+Local Outlier Factor,Product-day,forecasting_dataset.csv,3020,35,1.1589403973509933
